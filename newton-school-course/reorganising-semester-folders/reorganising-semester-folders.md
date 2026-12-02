@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `jfwrc5s0z806`  
-**Submission Time:** 2026-12-02T14:39:23.973Z
+**Submission Time:** 2026-12-02T14:46:03.196Z
 
 ## Problem Statement
 
@@ -57,16 +57,12 @@ NA
 ## Solution
 
 ```js
-// ─── 2 ───
 # Write your commands here
 mv maths sem1/
 mv phy physics
 rmdir computer_science
 mv cs computer_science
 rmdir tmp
-
-// ─── 5 ───
-All Test Cases Passed Successfully.
 ```
 
 ---
