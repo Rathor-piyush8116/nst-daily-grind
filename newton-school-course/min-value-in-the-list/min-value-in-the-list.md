@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `xn0ksxi18s8p`  
-**Submission Time:** 2026-12-02T11:33:53.381Z
+**Submission Time:** 2026-12-02T11:34:09.859Z
 
 ## Problem Statement
 
@@ -35,15 +35,11 @@ In the list, the minimum value present is 1.
 ## Solution
 
 ```js
-// ─── 2 ───
 # Your code here
 
 nums = list(map(int, input().split()))
 nums.sort()
 print(nums[0])
-
-// ─── 7 ───
-2
 ```
 
 ---
