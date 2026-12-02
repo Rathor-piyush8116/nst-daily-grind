@@ -1,5 +1,13 @@
-# Your code here
+// ─── 2 ───
+smallest = list(map(int,input().split()))
+minn=100
+for i in smallest:
+    if i < minn:
+        minn = i
+print(minn)
 
-nums = list(map(int, input().split()))
-nums.sort()
-print(nums[0])
+
+    
+
+// ─── 15 ───
+2
