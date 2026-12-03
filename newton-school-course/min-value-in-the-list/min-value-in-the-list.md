@@ -2,8 +2,8 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `xn0ksxi18s8p`  
-**Submission Time:** 2026-12-02T11:51:41.257Z
+**Problem Slug:** `1tj81adyh4ym`  
+**Submission Time:** 2026-12-03T17:14:12.434Z
 
 ## Problem Statement
 
@@ -35,19 +35,19 @@ In the list, the minimum value present is 1.
 ## Solution
 
 ```js
-// ─── 2 ───
-smallest = list(map(int,input().split()))
-minn=100
-for i in smallest:
-    if i < minn:
-        minn = i
-print(minn)
+// ─── 22 ───
+# Your code here
+nums = list(map(int, input().split()))
 
+min_val = nums[0]
+for num in nums[1:]:
+    if num < min_val:
+        min_val = num
 
-    
+print(min_val)
 
-// ─── 15 ───
-2
+// ─── 23 ───
+5 5 5 10 10 2
 ```
 
 ---
