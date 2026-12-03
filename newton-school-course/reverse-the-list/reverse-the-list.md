@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `g65qkperb7k7`  
-**Submission Time:** 2026-12-03T13:17:24.295Z
+**Submission Time:** 2026-12-03T13:29:39.050Z
 
 ## Problem Statement
 
@@ -37,16 +37,15 @@ The given list is [7, 4, 9], after reversing the list we get [9, 4, 7] as output
 ## Solution
 
 ```py
-// ─── 86 ───
+// ─── 91 ───
 def reverse_list(arr):
     rev = []
     for i in range(len(arr)-1,-1,-1):
         rev.append(arr[i])
     return rev
 
-
-// ─── 89 ───
-[6, 25, 2, 9, 17, 3]
+// ─── 92 ───
+3 17 9 2 25 6
 ```
 
 ---
