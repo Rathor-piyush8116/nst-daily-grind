@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `do3zt3qig9xc`  
-**Submission Time:** 2026-12-03T12:52:08.723Z
+**Submission Time:** 2026-12-03T12:52:28.652Z
 
 ## Problem Statement
 
@@ -25,16 +25,7 @@ The digits of the given number are: 2, 8, 3, 9 and 3. And their sum is 25.
 
 ## Solution
 
-```py
-// ─── 37 ───
-def sum_of_digits(N):
-    total = 0
-    while N>0:
-        total += N%10
-        N //= 10
-    return total
-
-// ─── 38 ───
+```js
 28393
 ```
 
