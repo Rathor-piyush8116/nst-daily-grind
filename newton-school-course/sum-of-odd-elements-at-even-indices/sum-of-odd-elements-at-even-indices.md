@@ -2,8 +2,8 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `uq5h6fp8dddz`  
-**Submission Time:** 2026-12-02T11:30:54.869Z
+**Problem Slug:** `d9ndnz8bmehu`  
+**Submission Time:** 2026-12-03T17:13:35.119Z
 
 ## Problem Statement
 
@@ -33,12 +33,19 @@ The sum of odd elements at even indices in this list is 16.
 ## Solution
 
 ```js
+// ─── 17 ───
 # Your code here
 nums = list(map(int, input().split()))
 
-odd_at_even_index_sum = sum(nums[i] for i in range(0, len(nums), 2) if nums[i] % 2 != 0)
+total = 0
+for i in range(0, len(nums), 2):
+    if nums[i] % 2 != 0:
+        total += nums[i]
 
-print(odd_at_even_index_sum)
+print(total)
+
+// ─── 20 ───
+12
 ```
 
 ---
