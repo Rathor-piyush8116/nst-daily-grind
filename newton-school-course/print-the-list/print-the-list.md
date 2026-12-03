@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `koh9hvlr82wh`  
-**Submission Time:** 2026-12-03T12:58:58.763Z
+**Submission Time:** 2026-12-03T13:08:53.480Z
 
 ## Problem Statement
 
@@ -29,12 +29,12 @@ Output
 ## Solution
 
 ```js
-// ─── 67 ───
+// ─── 78 ───
 # Your code here
 liss = list(map(int,input().split()))
 print(liss)
 
-// ─── 68 ───
+// ─── 79 ───
 1 2 3 4 5
 ```
 
