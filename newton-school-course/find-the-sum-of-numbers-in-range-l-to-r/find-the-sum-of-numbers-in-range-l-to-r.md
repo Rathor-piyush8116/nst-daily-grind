@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `lhbj4mjx7yns`  
-**Submission Time:** 2026-12-03T12:52:21.860Z
+**Submission Time:** 2026-12-03T13:08:57.121Z
 
 ## Problem Statement
 
@@ -34,7 +34,7 @@ Output
 ## Solution
 
 ```js
-// ─── 41 ───
+// ─── 82 ───
 l = int(input())
 r = int(input())
 count = 0
@@ -42,7 +42,7 @@ for i in range(l,r+1):
     count += i
 print(count)
 
-// ─── 42 ───
+// ─── 83 ───
 5
 10
 ```
