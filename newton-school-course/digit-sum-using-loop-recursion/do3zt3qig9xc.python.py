@@ -1,4 +1,4 @@
-// ─── 25 ───
+// ─── 37 ───
 def sum_of_digits(N):
     total = 0
     while N>0:
@@ -6,6 +6,5 @@ def sum_of_digits(N):
         N //= 10
     return total
 
-
-// ─── 31 ───
-25
+// ─── 38 ───
+28393
