@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `1m7v0qym2tp1`  
-**Submission Time:** 2026-12-03T12:42:42.559Z
+**Submission Time:** 2026-12-03T12:44:26.443Z
 
 ## Problem Statement
 
@@ -31,14 +31,14 @@ Output
 ## Solution
 
 ```js
-// ─── 2 ───
+// ─── 12 ───
 # Your code heren
 n=int(input())
 for i in range(1,n+1):
     print(i,end = " ")
 
-// ─── 5 ───
-1 2 3 4 5
+// ─── 13 ───
+5
 ```
 
 ---
