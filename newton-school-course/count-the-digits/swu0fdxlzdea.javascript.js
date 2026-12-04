@@ -1,4 +1,4 @@
-// ─── 10 ───
+// ─── 2 ───
 # Your code here
 n = int(input())
 
@@ -9,5 +9,5 @@ while n > 0:
 
 print(count)
 
-// ─── 15 ───
-5
+// ─── 3 ───
+28232
