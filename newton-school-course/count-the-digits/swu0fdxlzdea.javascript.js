@@ -1,4 +1,3 @@
-// ─── 2 ───
 # Your code here
 n = int(input())
 
@@ -8,6 +7,3 @@ while n > 0:
     count += 1
 
 print(count)
-
-// ─── 3 ───
-28232

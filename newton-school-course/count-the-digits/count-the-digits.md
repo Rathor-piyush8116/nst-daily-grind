@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `swu0fdxlzdea`  
-**Submission Time:** 2026-12-04T08:51:33.066Z
+**Submission Time:** 2026-12-04T09:08:44.521Z
 
 ## Problem Statement
 
@@ -40,7 +40,6 @@ There are total 5 digits in the given number that are: 2, 8, 2, 3 and 2.
 ## Solution
 
 ```js
-// ─── 2 ───
 # Your code here
 n = int(input())
 
@@ -50,9 +49,6 @@ while n > 0:
     count += 1
 
 print(count)
-
-// ─── 3 ───
-28232
 ```
 
 ---
