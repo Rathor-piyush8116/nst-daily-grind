@@ -1,0 +1,3 @@
+In this picture we will see a part of key board . In the corner of key board the esc key is removed and a ladder is going inside the ke board and also a man trying to go inside the key board and on the corner he put a bag .
+i think about this image shows the hidden feature of esc button .
+and i also think like the man is doing his job all day on key board thats why he is know every thing about the key board so ,he will try to fix the problem and also trying to do hidden feaiture of key board and all.
