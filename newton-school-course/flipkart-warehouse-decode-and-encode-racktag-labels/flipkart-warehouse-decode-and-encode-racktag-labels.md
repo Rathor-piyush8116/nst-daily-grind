@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `d04r24kptdav`  
-**Submission Time:** 2026-12-07T11:28:33.428Z
+**Submission Time:** 2026-12-10T10:43:25.384Z
 
 ## Problem Statement
 
@@ -130,8 +130,6 @@ How: both inbound files were moved into labels/archive/ with their old names, so
 ## Solution
 
 ```js
-// ─── 2 ───
-
 man rtag
 
 mkdir -p labels/archive
@@ -141,9 +139,6 @@ tail -n 1 inbound/night.txt | rtag decode --flags - > labels/decoded.txt
 rtag encode --v2 inbound/item.txt > labels/tag.txt
 
 mv inbound/item.txt inbound/night.txt labels/archive
-
-// ─── 6 ───
-pwd
 ```
 
 ---
