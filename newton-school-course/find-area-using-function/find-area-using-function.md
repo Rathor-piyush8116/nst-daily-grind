@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `sf6ymhvjjufy`  
-**Submission Time:** 2026-12-11T17:53:31.441Z
+**Submission Time:** 2026-12-11T17:54:04.372Z
 
 ## Problem Statement
 
@@ -51,9 +51,12 @@ Area = 5 × 4 = 20
 ## Solution
 
 ```py
-def area(x, y):
-    area=x*y
-    return area
+// ─── 2 ───
+def area(l,b):
+    return l*b
+
+// ─── 5 ───
+6
 ```
 
 ---

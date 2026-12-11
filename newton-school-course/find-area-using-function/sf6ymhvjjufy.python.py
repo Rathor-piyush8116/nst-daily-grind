@@ -1,3 +1,6 @@
-def area(x, y):
-    area=x*y
-    return area
+// ─── 2 ───
+def area(l,b):
+    return l*b
+
+// ─── 5 ───
+6
