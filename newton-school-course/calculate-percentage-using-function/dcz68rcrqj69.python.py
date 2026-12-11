@@ -1,2 +1,6 @@
+// ─── 2 ───
 def calculate_percentage(marks, total):
-    return int((marks/total)*100)
+    return marks * 100 // total
+
+// ─── 5 ───
+90
