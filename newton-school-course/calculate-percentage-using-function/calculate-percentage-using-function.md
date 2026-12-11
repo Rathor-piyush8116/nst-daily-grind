@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `dcz68rcrqj69`  
-**Submission Time:** 2026-12-11T17:46:41.763Z
+**Submission Time:** 2026-12-11T17:50:35.277Z
 
 ## Problem Statement
 
@@ -68,12 +68,8 @@ So, the function should return 90.
 ## Solution
 
 ```py
-// ─── 2 ───
 def calculate_percentage(marks, total):
     return marks * 100 // total
-
-// ─── 5 ───
-90
 ```
 
 ---
