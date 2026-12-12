@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `oruti6c1efe0`  
-**Submission Time:** 2026-12-12T11:06:13.698Z
+**Submission Time:** 2026-12-12T11:08:35.559Z
 
 ## Problem Statement
 
@@ -40,8 +40,9 @@ Output
 
 ## Solution
 
-```js
-10 25 15
+```py
+a,b,c = map(int,input().split())
+def greater(x,y):
 ```
 
 ---
