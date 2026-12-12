@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `uasjrrxukz6h`  
-**Submission Time:** 2026-12-03T17:21:11.140Z
+**Submission Time:** 2026-12-12T18:43:28.079Z
 
 ## Problem Statement
 
@@ -39,13 +39,8 @@ Explanation:
 ## Solution
 
 ```py
-// ─── 2 ───
 def is_power_of_four(n):
     return n > 0 and (n & (n - 1)) == 0 and (n & 0x55555555) != 0
-
-
-// ─── 8 ───
-True
 ```
 
 ---
