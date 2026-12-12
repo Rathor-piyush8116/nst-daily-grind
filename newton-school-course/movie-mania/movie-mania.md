@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `sr09c3rxyaqp`  
-**Submission Time:** 2026-12-12T18:56:29.313Z
+**Submission Time:** 2026-12-12T19:03:47.622Z
 
 ## Problem Statement
 
@@ -59,7 +59,6 @@ Explanation:
 ## Solution
 
 ```js
-// ─── 2 ───
 # Your code here
 year1, year2, year3, year4 = map(int, input().split())
 
@@ -79,9 +78,6 @@ if year4 < earliest_year:
     movie_name = "Aquaman"
 
 print(movie_name)
-
-// ─── 3 ───
-2014 2015 2019 1989
 ```
 
 ---
