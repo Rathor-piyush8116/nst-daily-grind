@@ -2,8 +2,8 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `ppa7hbmuv3ge`  
-**Submission Time:** 2026-12-11T17:44:28.983Z
+**Problem Slug:** `bcuj6c7ws1j5`  
+**Submission Time:** 2026-12-12T11:06:03.079Z
 
 ## Problem Statement
 
