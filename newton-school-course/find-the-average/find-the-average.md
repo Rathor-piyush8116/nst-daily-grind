@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `r2hqvi22k6cn`  
-**Submission Time:** 2026-12-12T18:11:57.521Z
+**Submission Time:** 2026-12-12T18:13:17.332Z
 
 ## Problem Statement
 
@@ -37,12 +37,12 @@ Output
 ## Solution
 
 ```py
-// ─── 2 ───
+// ─── 25 ───
 def average_of_three(a, b, c):
     return (a + b + c) // 3
 
-// ─── 19 ───
-2
+// ─── 26 ───
+1 2 4
 ```
 
 ---
