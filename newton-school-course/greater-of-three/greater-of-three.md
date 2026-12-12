@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `oruti6c1efe0`  
-**Submission Time:** 2026-12-12T11:08:35.559Z
+**Submission Time:** 2026-12-12T18:51:52.382Z
 
 ## Problem Statement
 
@@ -40,9 +40,18 @@ Output
 
 ## Solution
 
-```py
+```js
+// ─── 2 ───
+# Your code here
 a,b,c = map(int,input().split())
-def greater(x,y):
+
+x = greater(a,b)
+answer = greater(x,c)
+
+print(answer)
+
+// ─── 3 ───
+10 25 15
 ```
 
 ---
