@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `xw8oi3k212gv`  
-**Submission Time:** 2026-12-12T11:05:10.142Z
+**Submission Time:** 2026-12-12T18:47:55.937Z
 
 ## Problem Statement
 
@@ -72,20 +72,11 @@ Since one condition is False, bridges cannot enclose a region; the output is "NO
 ## Solution
 
 ```py
-// ─── 2 ───
 def is_triangle(a,b,c):
     if a+b>c and b+c > a and a+c > b:
         return "YES"
     else:
         return "NO"
-
-
-
-
-
-
-// ─── 8 ───
-YES
 ```
 
 ---
