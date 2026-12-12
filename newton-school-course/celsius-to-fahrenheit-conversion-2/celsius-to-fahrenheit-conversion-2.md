@@ -2,8 +2,8 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `kqvs0ka7nsoe`  
-**Submission Time:** 2026-12-12T11:01:22.160Z
+**Problem Slug:** `f7gitcke48t9`  
+**Submission Time:** 2026-12-12T18:35:58.917Z
 
 ## Problem Statement
 
@@ -52,10 +52,16 @@ So the output is 98.6.
 ## Solution
 
 ```py
+// ─── 2 ───
+# celsius = float(input)
 def celsius_to_fahrenheit(celsius):
    #Return the corresponding temperature in Fahrenheit (as a float).
-   fahrenheit = (celsius*9/5)+32
-   return fahrenheit
+   Fahrenheit = (celsius * 9 / 5) + 32
+   return Fahrenheit
+
+
+// ─── 9 ───
+0
 ```
 
 ---
