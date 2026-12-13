@@ -1,11 +1,14 @@
-n ,m = map(int,input().split())
-
-matrix = []
+// ─── 2 ───
+n,m = map(int,input().split())
 for i in range(n):
-    l1 = list(map(int,input().split()))
-    matrix.append(l1)
+    arr = list(map(int,input().split()))
 
-for i in range(n):
-    for j in range(m):
-        print(matrix[i][j],end=" ")
-    print()
+    mat=[]
+    for i in range(len(arr)):
+        mat.append(arr[i])
+    print(*mat)
+
+// ─── 12 ───
+1 2
+3 4
+5 6
