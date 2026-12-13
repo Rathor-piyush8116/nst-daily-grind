@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `1al8tjxfiocw`  
-**Submission Time:** 2026-12-13T13:29:04.030Z
+**Submission Time:** 2026-12-13T13:32:48.332Z
 
 ## Problem Statement
 
@@ -34,22 +34,20 @@ No
 
 ```js
 // ─── 2 ───
-n = int(input().strip())
-
+n = int(input())
 original = n
-reversed_num = 0
-
+rev = 0
 while n > 0:
-    reversed_num = reversed_num * 10 + (n % 10)
+    digit = n % 10
+    rev = rev * 10 + digit
     n //= 10
-
-if original == reversed_num:
+if original == rev:
     print("Yes")
 else:
     print("No")
 
-// ─── 3 ───
-54145
+// ─── 6 ───
+Yes
 ```
 
 ---

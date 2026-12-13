@@ -1,17 +1,15 @@
 // ─── 2 ───
-n = int(input().strip())
-
+n = int(input())
 original = n
-reversed_num = 0
-
+rev = 0
 while n > 0:
-    reversed_num = reversed_num * 10 + (n % 10)
+    digit = n % 10
+    rev = rev * 10 + digit
     n //= 10
-
-if original == reversed_num:
+if original == rev:
     print("Yes")
 else:
     print("No")
 
-// ─── 3 ───
-54145
+// ─── 6 ───
+Yes
