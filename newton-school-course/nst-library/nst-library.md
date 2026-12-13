@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `bcuj6c7ws1j5`  
-**Submission Time:** 2026-12-13T08:33:05.819Z
+**Submission Time:** 2026-12-13T08:59:30.858Z
 
 ## Problem Statement
 
@@ -73,6 +73,7 @@ Invalid rental duration
 ## Solution
 
 ```py
+// ─── 2 ───
 # Your code here
 d = int(input())
 bt = int(input())
@@ -114,6 +115,11 @@ if d <= 0:
 else:
     total = int(member_status(ms))
     print(total)
+
+// ─── 3 ───
+4
+1
+1
 ```
 
 ---
