@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `c6ypiqf028sq`  
-**Submission Time:** 2026-12-13T16:56:27.628Z
+**Submission Time:** 2026-12-13T18:36:24.147Z
 
 ## Problem Statement
 
@@ -29,12 +29,8 @@ Output
 ## Solution
 
 ```js
-// ─── 2 ───
 arr = list(map(int,input().split()))
 print(arr)
-
-// ─── 7 ───
-[1, 2, 3, 4, 5]
 ```
 
 ---
