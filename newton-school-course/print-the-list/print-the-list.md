@@ -2,8 +2,8 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `koh9hvlr82wh`  
-**Submission Time:** 2026-12-03T13:08:53.480Z
+**Problem Slug:** `c6ypiqf028sq`  
+**Submission Time:** 2026-12-13T16:54:30.089Z
 
 ## Problem Statement
 
@@ -29,12 +29,6 @@ Output
 ## Solution
 
 ```js
-// ─── 78 ───
-# Your code here
-liss = list(map(int,input().split()))
-print(liss)
-
-// ─── 79 ───
 1 2 3 4 5
 ```
 
