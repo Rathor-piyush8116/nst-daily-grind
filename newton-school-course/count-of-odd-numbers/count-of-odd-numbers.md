@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `b2ocdbc6bauy`  
-**Submission Time:** 2026-12-13T19:05:33.677Z
+**Submission Time:** 2026-12-13T19:54:52.504Z
 
 ## Problem Statement
 
@@ -35,8 +35,15 @@ Output:
 ## Solution
 
 ```js
-5 
-1 2 3 4 5
+n = int(input())
+arr = list(map(int, input().split()))
+
+odd_count = 0
+
+for num in arr:
+    if num % 2 != 0:
+        odd_count+=1
+print(odd_count)
 ```
 
 ---
