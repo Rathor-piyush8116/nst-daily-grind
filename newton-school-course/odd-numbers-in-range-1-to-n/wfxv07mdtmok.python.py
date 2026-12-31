@@ -1,4 +1,3 @@
-// ─── 2 ───
 def print_odd(current, n):
     if current > n:
         return
@@ -8,6 +7,3 @@ def print_odd(current, n):
 
 n = int(input().strip())
 print_odd(1, n)
-
-// ─── 3 ───
-5

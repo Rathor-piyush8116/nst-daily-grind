@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `wfxv07mdtmok`  
-**Submission Time:** 2026-12-03T17:18:27.510Z
+**Submission Time:** 2026-12-31T18:28:23.228Z
 
 ## Problem Statement
 
@@ -33,7 +33,6 @@ Output
 ## Solution
 
 ```py
-// ─── 2 ───
 def print_odd(current, n):
     if current > n:
         return
@@ -43,9 +42,6 @@ def print_odd(current, n):
 
 n = int(input().strip())
 print_odd(1, n)
-
-// ─── 3 ───
-5
 ```
 
 ---
