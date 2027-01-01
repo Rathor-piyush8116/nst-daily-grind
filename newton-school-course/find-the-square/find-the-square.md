@@ -2,8 +2,8 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `wp682yj1lkao`  
-**Submission Time:** 2026-12-11T17:29:01.878Z
+**Problem Slug:** `y9piq6tnftz5`  
+**Submission Time:** 2027-01-01T17:33:34.813Z
 
 ## Problem Statement
 
@@ -26,9 +26,13 @@ The given number is 4, and its square will be 4 * 4 = 16.
 ## Solution
 
 ```js
-x=int(input())
-square = x*x
-print(square)
+// ─── 16 ───
+# Your code here
+x = int(input())
+print(x*x)
+
+// ─── 21 ───
+16
 ```
 
 ---
